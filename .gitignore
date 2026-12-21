@@ -1,0 +1,17 @@
+/out/
+/private/
+/inputs/
+__pycache__/
+*.apk
+*.zip
+*.tar*
+*.so*
+*.xml
+*.log
+*.csv
+*.img
+*.bin
+*.txt
+*.jar
+*.dex
+*.pyc
