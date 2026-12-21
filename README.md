@@ -191,8 +191,7 @@ Expect version `0.1.0` and the SHA-256 from step 4. If only one copy exists, res
 ## Credits
 
 - **[amrbashir](https://github.com/amrbashir)** — Created the original [Raphael Fingerprint Calibration](https://github.com/amrbashir/raphael-fingerprint-calibration) project.
-- **[bzglve](https://github.com/bzglve)** — Initiated the project, performed the physical calibration, tested fingerprint unlock, validated the results and published the guide.
-- **OpenAI Codex (GPT-6)** — Led the [technical investigation](RESULTS.md), reverse-engineered Goodix components, designed the experiments, developed the diagnostic tools and one-boot KernelSU module, analyzed the logs and wrote the documentation.
+- **OpenAI Codex (GPT-6.3 Astra)** — Led the [technical investigation](RESULTS.md), reverse-engineered Goodix components, designed the experiments, developed the diagnostic tools and one-boot KernelSU module, analyzed the logs and wrote the documentation.
 
 The device owner and the AI coding agent worked together on this project. All reported hardware results came from tests on a physical Xiaomi Mi 9T Pro.
 
