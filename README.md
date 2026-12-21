@@ -188,6 +188,12 @@ adb -d shell "su -c 'sha256sum /data/adb/modules/raphael_fingerprint_calibration
 
 Expect version `0.1.0` and the SHA-256 from step 4. If only one copy exists, restore the missing copy before granting root.
 
-## Credits and scope
+## Credits
 
-The [upstream project](https://github.com/amrbashir/raphael-fingerprint-calibration) provides the calibration client. This repository provides a one-boot integration for the tested crDroid build, a backup utility and [the investigation](RESULTS.md). The APK, vendor library, device manifest and private calibration data stay outside Git.
+- **[amrbashir](https://github.com/amrbashir)** — Created the original [Raphael Fingerprint Calibration](https://github.com/amrbashir/raphael-fingerprint-calibration) project.
+- **[bzglve](https://github.com/bzglve)** — Initiated the project, performed the physical calibration, tested fingerprint unlock, validated the results and published the guide.
+- **OpenAI Codex (GPT-6)** — Led the [technical investigation](RESULTS.md), reverse-engineered Goodix components, designed the experiments, developed the diagnostic tools and one-boot KernelSU module, analyzed the logs and wrote the documentation.
+
+The device owner and the AI coding agent worked together on this project. All reported hardware results came from tests on a physical Xiaomi Mi 9T Pro.
+
+*Special thanks to the original Xiaomi retail box for its unexpected contribution to fingerprint calibration.*
